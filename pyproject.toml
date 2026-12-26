@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-hunch"
+version = "0.1.0"
+description = "Find files you may have forgotten to change, using local Git history."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+keywords = ["git", "code-review", "developer-tools", "temporal-coupling"]
+
+[project.scripts]
+git-hunch = "hunch:main"
+
+[tool.setuptools]
+py-modules = ["hunch"]
